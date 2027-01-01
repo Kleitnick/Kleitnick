@@ -1,4 +1,4 @@
 ### Kleitnick
 
-Developer. Luau and Python.
+Developer.
 i use AI for experiments but nothing more.
